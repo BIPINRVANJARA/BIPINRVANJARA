@@ -1,5 +1,53 @@
-# 💫 About Me:
-👨‍💻 I’m currently working on<br>Building cybersecurity and AI based projects like Voice-Based OTP Scam Detection tools and smart security applications.<br><br>🤝 I’m looking to collaborate on<br>Open source cybersecurity tools, web applications, and innovative student projects.<br><br>🆘 I’m looking for help with<br>Advanced cybersecurity techniques, penetration testing, and scalable backend architecture.<br><br>🌱 I’m currently learning<br>Ethical hacking, Python security tools, web development, and AI integrations.<br><br>💬 Ask me about<br>Python, web development, cybersecurity basics, project building, and tech ideas.<br><br>⚡ Fun fact<br>I enjoy turning real-world problems into practical tech solutions and building projects that actually help people.
+# Hi, I'm Bipin Vanzara 👋
+
+### Aspiring Agentic AI Engineer | LLM Application Developer | Python Developer
+
+I'm an Information Technology diploma student from Gujarat, India, passionate about building practical AI-powered applications, intelligent agents, and automation systems.
+
+I work with **LLMs, Retrieval-Augmented Generation (RAG), AI agent workflows, Python, and full-stack development** to turn ideas into functional products. As the founder and lead developer of **KyvraOne**, I also build and deploy digital solutions for real-world clients.
+
+### 🚀 What I Build
+- 🤖 **Agentic AI & LLM Applications** — Tool calling, multi-step task execution, and workflow automation.
+- 🧠 **RAG Systems** — Document retrieval, full-text search, and source-attributed AI responses.
+- 💻 **Full-Stack Applications** — REST APIs, web applications, mobile apps, and backend integrations.
+- 🔐 **Cybersecurity Tools** — Network monitoring, Zeek IDS automation, and security-focused utilities.
+- 🎙️ **IoT & Intelligent Automation** — ESP32-based systems, voice commands, and hardware-software integration.
+
+### 🛠️ Tech Stack
+
+**Languages:** Python, Dart, C++, SQL  
+**AI & LLMs:** RAG, LLM API Integration, Prompt Engineering, Tool Calling, Workflow Orchestration  
+**Backend & Databases:** FastAPI, REST APIs, PostgreSQL, Supabase, Firebase  
+**Web & Mobile:** React, Vite, Flutter, Tailwind CSS  
+**Systems & Tools:** Git, GitHub, Linux, Zeek IDS, ESP32, WebSockets
+
+### 🌟 Featured Projects
+
+- **EduAI** — A multi-tenant academic platform with a RAG-powered assistant, role-based access, and multilingual chat and voice.
+- **Agent Desk OS** — A Python desktop AI agent designed for tool invocation and multi-step task execution.
+- **AuraSurface** — An acoustic surface controller combining ESP32 audio sensing with Python-based desktop automation.
+- **Zeek IDS Setup Tool** — A Python CLI for automating Zeek installation, network configuration, port-scan detection, and alerting.
+- **Smart Lost Item Finder** — An IoT solution integrating Flutter, ESP32, RF hardware, and Firebase.
+- **Timecloud** — An offline-first college timetable application with local notifications.
+
+### 💼 Beyond Coding
+
+As the founder of **KyvraOne**, I work on client projects from initial planning and development through deployment. This experience helps me connect technical problem-solving with practical product requirements.
+
+### 🎯 Current Focus
+
+- Building reliable, tool-using AI agents.
+- Improving LLM application architecture and RAG pipelines.
+- Exploring AI automation, evaluation, and security.
+- Developing production-oriented projects and contributing to the developer community.
+
+### 🤝 Let's Connect
+
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/bipin-vanjara-it-gph-dte-423505375)
+- **Portfolio:** [cyberidfc.netlify.app](https://cyberidfc.netlify.app/)
+- **GitHub:** [@BIPINRVANJARA](https://github.com/BIPINRVANJARA)
+
+*Building smarter systems, one project at a time.* 🚀
 
 
 ## 🌐 Socials:
